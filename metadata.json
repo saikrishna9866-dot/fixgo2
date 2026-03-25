@@ -1,0 +1,5 @@
+{
+  "name": "FixiGo Admin Dashboard",
+  "description": "Centralized administration panel for FixiGo to manage home services, providers, users, and platform operations.",
+  "requestFramePermissions": []
+}
